@@ -1,5 +1,6 @@
 # MyFishy
 Multiplayer aquarium management game made in 2024.
 
-<img width="1700" height="2200" alt="fish game (1)" src="https://github.com/user-attachments/assets/90664a62-dc4e-4682-a886-ea3c66986c3a" />
-<img width="1700" height="2200" alt="fish game (2)" src="https://github.com/user-attachments/assets/ecab88ca-1ba0-461f-9b2c-32c88bcf9041" />
+# Decor placement system:
+A mobile compatible grid-based placement system that gives players full freedom to decorate the fish tank as they’d like.  https://youtu.be/WViuDE-KYfA 
+<img width="622" height="101" alt="Fisch Tank" src="https://github.com/user-attachments/assets/031d182e-f5c4-41fe-96fd-f0230087689e" />
